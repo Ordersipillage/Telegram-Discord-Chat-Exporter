@@ -1,0 +1,23 @@
+{
+  "repo": "telegram-discord-chat-exporter",
+  "product": "Telegram Discord Chat Exporter",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "telegram-discord-chat-exporter",
+    "telegram-discord",
+    "telegram-discord-exporter",
+    "how-to-install-telegram-discord",
+    "how-to-setup-telegram-discord",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "telegram-chat"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Telegram Discord Chat Exporter"
+}
